@@ -1,0 +1,12 @@
+node_modules
+.next
+.data
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Evaluation data is personal (voices, faces, workshops): keep it on your machine, commit only the code and aggregates.
+eval/voice/
+eval/craft/
+eval/CONSENT_LOG.csv
