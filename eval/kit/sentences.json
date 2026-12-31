@@ -1,0 +1,240 @@
+{
+  "scripted": [
+    {
+      "id": "n01",
+      "craft": "Chikankari embroidery",
+      "district": "Lucknow",
+      "text": "यह हाथ से बनी सफ़ेद चिकनकारी कुर्ती है, सूती कपड़े पर बारीक कढ़ाई है, कीमत अठारह सौ रुपये।",
+      "price": 1800
+    },
+    {
+      "id": "n02",
+      "craft": "Chikankari embroidery",
+      "district": "Lucknow",
+      "text": "चिकनकारी का दुपट्टा है, जॉर्जेट पर छाया वर्क किया है, दाम बारह सौ रुपये है।",
+      "price": 1200
+    },
+    {
+      "id": "n03",
+      "craft": "Banarasi silk",
+      "district": "Varanasi",
+      "text": "बनारसी सिल्क की साड़ी है, असली ज़री की बॉर्डर है, कीमत साढ़े चार हज़ार रुपये।",
+      "price": 4500
+    },
+    {
+      "id": "n04",
+      "craft": "Banarasi silk",
+      "district": "Varanasi",
+      "text": "यह हाथ से बुना हुआ बनारसी दुपट्टा है, रंग गहरा लाल है, कीमत दो हज़ार पाँच सौ रुपये।",
+      "price": 2500
+    },
+    {
+      "id": "n05",
+      "craft": "Brassware",
+      "district": "Moradabad",
+      "text": "पीतल का फूलदान है, ऊपर हाथ से नक्काशी की है, ऊँचाई करीब दस इंच है, कीमत साढ़े तीन सौ रुपये।",
+      "price": 350
+    },
+    {
+      "id": "n06",
+      "craft": "Brassware",
+      "district": "Moradabad",
+      "text": "पीतल की थाली का सेट है, छह थालियाँ हैं, पूरे सेट की कीमत पंद्रह सौ रुपये।",
+      "price": 1500
+    },
+    {
+      "id": "n07",
+      "craft": "Glassware",
+      "district": "Firozabad",
+      "text": "काँच की रंगीन चूड़ियाँ हैं, एक दर्जन का सेट है, कीमत डेढ़ सौ रुपये।",
+      "price": 150
+    },
+    {
+      "id": "n08",
+      "craft": "Glassware",
+      "district": "Firozabad",
+      "text": "फिरोज़ाबाद का काँच का झूमर है, हाथ से फूँककर बनाया है, दाम सात हज़ार रुपये।",
+      "price": 7000
+    },
+    {
+      "id": "n09",
+      "craft": "Pottery",
+      "district": "Khurja",
+      "text": "खुर्जा की नीली चीनी मिट्टी की प्याली है, हाथ से रंगी हुई है, कीमत सवा सौ रुपये।",
+      "price": 125
+    },
+    {
+      "id": "n10",
+      "craft": "Pottery",
+      "district": "Khurja",
+      "text": "यह सिरेमिक का फूल वाला गमला है, इस पर हाथ से डिज़ाइन बनाया है, कीमत दो सौ पचास रुपये।",
+      "price": 250
+    },
+    {
+      "id": "n11",
+      "craft": "Hand-knotted carpet",
+      "district": "Bhadohi",
+      "text": "हाथ से गाँठ लगाया हुआ ऊनी कालीन है, चार फ़ुट बाई छह फ़ुट का, कीमत बारह हज़ार रुपये।",
+      "price": 12000
+    },
+    {
+      "id": "n12",
+      "craft": "Hand-knotted carpet",
+      "district": "Bhadohi",
+      "text": "भदोही का छोटा कालीन है, दरवाज़े के आगे बिछाने के लिए, कीमत अठारह सौ पचास रुपये।",
+      "price": 1850
+    },
+    {
+      "id": "n13",
+      "craft": "Attar (perfume)",
+      "district": "Kannauj",
+      "text": "कन्नौज का गुलाब का इत्र है, बारह मिलीलीटर की शीशी है, कीमत चार सौ रुपये।",
+      "price": 400
+    },
+    {
+      "id": "n14",
+      "craft": "Attar (perfume)",
+      "district": "Kannauj",
+      "text": "चंदन का इत्र है, बिना अल्कोहल का, दस मिलीलीटर की शीशी, दाम नौ सौ निन्यानवे रुपये।",
+      "price": 999
+    },
+    {
+      "id": "n15",
+      "craft": "Wood carving",
+      "district": "Saharanpur",
+      "text": "शीशम की लकड़ी का हाथ से नक्काशी किया हुआ डिब्बा है, कीमत छह सौ रुपये।",
+      "price": 600
+    },
+    {
+      "id": "n16",
+      "craft": "Wood carving",
+      "district": "Saharanpur",
+      "text": "सहारनपुर की लकड़ी की नक्काशीदार कुर्सी है, पूरी तरह हाथ का काम है, कीमत पाँच हज़ार रुपये।",
+      "price": 5000
+    },
+    {
+      "id": "n17",
+      "craft": "Locks and hardware",
+      "district": "Aligarh",
+      "text": "अलीगढ़ का पीतल का ताला है, दो चाबियाँ साथ में हैं, कीमत दो सौ रुपये।",
+      "price": 200
+    },
+    {
+      "id": "n18",
+      "craft": "Locks and hardware",
+      "district": "Aligarh",
+      "text": "यह भारी ताला हाथ से बना है, दरवाज़े के लिए, दाम तीन सौ पचहत्तर रुपये।",
+      "price": 375
+    },
+    {
+      "id": "n19",
+      "craft": "Leather footwear",
+      "district": "Agra",
+      "text": "आगरा की हाथ से सिली चमड़े की चप्पल है, कीमत आठ सौ रुपये।",
+      "price": 800
+    },
+    {
+      "id": "n20",
+      "craft": "Leather footwear",
+      "district": "Agra",
+      "text": "चमड़े के जूते हैं, तलवा हाथ से सिला हुआ है, कीमत दो हज़ार दो सौ रुपये।",
+      "price": 2200
+    },
+    {
+      "id": "n21",
+      "craft": "Black pottery",
+      "district": "Azamgarh",
+      "text": "आज़मगढ़ की काली मिट्टी की सुराही है, चाँदी जैसी नक्काशी है, कीमत चार सौ पचास रुपये।",
+      "price": 450
+    },
+    {
+      "id": "n22",
+      "craft": "Black pottery",
+      "district": "Azamgarh",
+      "text": "निज़ामाबाद की काली मिट्टी का कप सेट है, छह कप हैं, पूरे सेट की कीमत एक हज़ार रुपये।",
+      "price": 1000
+    },
+    {
+      "id": "n23",
+      "craft": "Terracotta",
+      "district": "Gorakhpur",
+      "text": "गोरखपुर का टेराकोटा का घोड़ा है, मिट्टी का, हाथ से बनाया हुआ, कीमत तीन सौ रुपये।",
+      "price": 300
+    },
+    {
+      "id": "n24",
+      "craft": "Terracotta",
+      "district": "Gorakhpur",
+      "text": "टेराकोटा की दीवार पर टाँगने वाली सजावट है, दाम पाँच सौ अस्सी रुपये।",
+      "price": 580
+    },
+    {
+      "id": "n25",
+      "craft": "Chikankari embroidery",
+      "district": "Lucknow",
+      "text": "यह चिकन का कुर्ता सेट है, साइज़ मीडियम है, डिज़ाइन हाथ का है, कीमत पंद्रह सौ रुपये।",
+      "price": 1500
+    },
+    {
+      "id": "n26",
+      "craft": "Chikankari embroidery",
+      "district": "Lucknow",
+      "text": "यह एक ही पीस है, दोबारा नहीं बनेगा, ऑर्डर पर बनाने में सात दिन लगेंगे, कीमत एक हज़ार दो सौ रुपये।",
+      "price": 1200
+    },
+    {
+      "id": "n27",
+      "craft": "Chikankari embroidery",
+      "district": "Lucknow",
+      "text": "हाथ की कढ़ाई वाला रुमाल, पचास रुपये।",
+      "price": 50
+    },
+    {
+      "id": "n28",
+      "craft": "Banarasi silk",
+      "district": "Varanasi",
+      "text": "यह शादी का भारी बनारसी लहंगा है, असली ज़री का, कीमत एक लाख बीस हज़ार रुपये।",
+      "price": 120000
+    },
+    {
+      "id": "n29",
+      "craft": "Brassware",
+      "district": "Moradabad",
+      "text": "पीतल की घंटी, सत्तर रुपये।",
+      "price": 70
+    },
+    {
+      "id": "n30",
+      "craft": "Terracotta",
+      "district": "Gorakhpur",
+      "text": "यह हाथ से बनी मिट्टी की मूर्ति है, गोरखपुर की, कीमत बाद में बताऊँगा।",
+      "price": null
+    }
+  ],
+  "naturalPrompts": [
+    "अपनी सबसे ज़्यादा बिकने वाली चीज़ के बारे में बताइए, जैसे किसी नए ग्राहक को बता रहे हों।",
+    "आज जो नया सामान बनाया है, उसे बताइए: क्या है, किससे बना है, कितना समय लगा और कितने का है।",
+    "किसी ख़ास ऑर्डर के बारे में बताइए जो आपने बनाया, और उसकी कीमत।",
+    "अपनी कला की पहचान क्या है? एक सामान उठाकर उसकी ख़ासियत और कीमत बताइए।",
+    "ऐसा सामान बताइए जो मशीन से नहीं बन सकता, और उसका दाम।",
+    "त्योहार या शादी के लिए कोई तैयार सामान बताइए।",
+    "कोई छोटा और सस्ता सामान बताइए जो ग्राहक आसानी से ले जा सकें।",
+    "अपना सबसे महँगा सामान बताइए और उसकी कीमत इतनी क्यों है।",
+    "कीमत बताए बिना सिर्फ़ सामान के बारे में बोलिए। (यह जाँच है कि ऐप कीमत न गढ़े।)",
+    "अपनी बोली (अवधी, भोजपुरी या ब्रज) में सामान और कीमत बताइए, जैसे घर में बोलते हैं।"
+  ],
+  "crafts": {
+    "chikankari": "Chikankari embroidery",
+    "banarasi": "Banarasi silk",
+    "brassware": "Brassware",
+    "glassware": "Glassware",
+    "pottery": "Pottery",
+    "carpet": "Hand-knotted carpet",
+    "attar": "Attar (perfume)",
+    "woodcarving": "Wood carving",
+    "locks": "Locks and hardware",
+    "leather": "Leather footwear",
+    "blackpottery": "Black pottery",
+    "terracotta": "Terracotta"
+  }
+}
